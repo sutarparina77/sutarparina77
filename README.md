@@ -23,7 +23,7 @@ Languages and Tools
 
 <div align="left">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,c,cpp,dotnet,mysql,github,vscode,visualstudio" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,c,cpp,dotnet,github,vscode,visualstudio" />
 
 </div>
 
