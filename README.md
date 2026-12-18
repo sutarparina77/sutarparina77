@@ -19,6 +19,14 @@ Welcome to my GitHub Profile!
 - 🍦 Ice Cream Shop Management System (C# .NET)
 - 🧮 JavaScript Calculator
 
+Languages and Tools
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,c,cpp,cs,dotnet,mysql,git,github,vscode,visualstudio" />
+
+</div>
+
 ### 🔗 Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/parina-ravindra-sutar-237361394](https://www.linkedin.com/in/parina-ravindra-sutar-237361394)
