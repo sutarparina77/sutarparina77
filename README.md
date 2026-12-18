@@ -10,15 +10,6 @@ Welcome to my GitHub Profile!
 - 🚀 Building projects to improve my programming skills.
 - 🎯 Goal: Become a Professional Software Developer.
 
-
-### 📂 My Projects
-
-- 🌐 Personal Portfolio Website
-- 🎓 Aacharya Academy Website
-- ±  React Counter Application
-- 🍦 Ice Cream Shop Management System (C# .NET)
-- 🧮 JavaScript Calculator
-
 ### Languages and Tools
 
 <div align="left">
