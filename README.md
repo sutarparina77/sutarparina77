@@ -19,7 +19,7 @@ Welcome to my GitHub Profile!
 - 🍦 Ice Cream Shop Management System (C# .NET)
 - 🧮 JavaScript Calculator
 
-Languages and Tools
+### Languages and Tools
 
 <div align="left">
 
