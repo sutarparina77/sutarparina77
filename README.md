@@ -18,14 +18,6 @@ Welcome to my GitHub Profile!
 
 </div>
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=sutarparina77&show_icons=true&theme=default&hide_border=true" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutarparina77&layout=compact&theme=default&hide_border=true" />
-
-</div>
-
 ### 🔗 Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/parina-ravindra-sutar-237361394](https://www.linkedin.com/in/parina-ravindra-sutar-237361394)
