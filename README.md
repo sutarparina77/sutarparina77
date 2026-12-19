@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="images/developer.gif" width="280" alt="Animated Developer" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" />
 <br/>
 
 # Hi 👋, I'm Parina Sutar
