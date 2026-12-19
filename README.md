@@ -1,9 +1,30 @@
-# Hi 👋, I'm Parina Sutar!
+<div align="center">
 
-### 💻 Aspiring Web Developer | .Net Developer
+<img src="images/developer.gif" width="280" alt="Animated Developer" />
 
-Welcome to my GitHub Profile!
+<br/>
 
+# Hi 👋, I'm Parina Sutar
+
+<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Web+Developer;Learning+React.js+and+Web+Development;Turning+Ideas+into+Projects!" alt="Typing SVG" />
+
+<br/><br/>
+
+<!-- LinkedIn Button -->
+<a href="https://www.linkedin.com/in/parina-ravindra-sutar-237361394">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<!-- Profile Views -->
+<img src="https://komarev.com/ghpvc/?username=sutarparina77&label=Profile%20Views&color=0e75b6&style=flat" />
+
+<br/><br/>
+
+## Hustling Today for the Future I See..! 🚀
+
+</div>
 - 🎓 Currently pursuing BCS (Computer Science) II Year
 - 🌱 Learning Web Development and .Net.
 - 💻 Interested in creating responsive websites and applications.
