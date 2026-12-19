@@ -1,8 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" />
-<br/>
-
 # Hi 👋, I'm Parina Sutar
 
 <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Web+Developer;Learning+React.js+and+Web+Development;Turning+Ideas+into+Projects!" alt="Typing SVG" />
