@@ -2,6 +2,12 @@
 
 # Hi 👋, I'm Parina Sutar
 
+<div align="center">
+  <img src="./Animated Developer Desk Storyboard.gif"
+       width="350"
+       alt="Animated Developer"/>
+</div>
+
 <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Web+Developer;Learning+React.js+and+Web+Development;Turning+Ideas+into+Projects!" alt="Typing SVG" />
 
 <br/><br/>
