@@ -6,7 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Web+Developer;Learning+React.js+and+Web+Development;Turning+Ideas+into+Projects!" alt="Typing SVG" />
 
-<br/><br/>
 <!-- LinkedIn Button -->
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
